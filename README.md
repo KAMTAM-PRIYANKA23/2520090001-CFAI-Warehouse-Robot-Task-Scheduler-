@@ -1,4 +1,41 @@
-# Warehouse Robot Task Scheduler — AI Techniques
+# Warehouse Robot Task Scheduler
+
+> Search, constraint satisfaction and intelligent decision-making in a simulated warehouse.
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![AI](https://img.shields.io/badge/Domain-Artificial_Intelligence-blue)
+![Simulation](https://img.shields.io/badge/Environment-Grid_Simulation-lightgrey)
+
+## Engineering Overview
+
+A modular console-based AI application exploring robot task allocation, path planning, battery constraints, conflict resolution and decision-making under uncertainty.
+
+## Hybrid AI Architecture
+
+```mermaid
+flowchart TD
+    A[Warehouse Environment] --> B[CSP Task Allocation]
+    B --> C[Bayesian Obstacle Assessment]
+    C --> D[A-Star Path Planning]
+    D --> E[Utility-Based Conflict Resolution]
+    E --> F[Task Execution Simulation]
+    F --> G[Explainable Decision Traces]
+```
+
+## Core Techniques
+
+| Area | Techniques |
+| --- | --- |
+| Environment | PEAS, state representation, graphs |
+| Search | BFS, DFS, UCS, A* |
+| Scheduling | CSP, backtracking, MRV, LCV |
+| Decision Making | Utility functions, multi-agent reasoning |
+| Uncertainty | Bayesian inference and sequential updating |
+| Integration | Hybrid AI pipeline |
+
+This is an educational simulation rather than a deployed industrial robotics system.
+
+## Detailed Technical Documentation
 
 > A complete console-based AI project for academic study, mapping every feature to a Course Outcome (CO1–CO6).
 
@@ -227,3 +264,16 @@ A: CSP backtracking is O(d^n) — exponential in the number of tasks. For 100+ t
   - Ch. 6: CSP (CO3)
   - Ch. 5: Adversarial Search (CO4)
   - Ch. 12-13: Probabilistic Reasoning (CO5)
+
+
+---
+
+## Author
+
+**Kamtam Priyanka**
+
+B.Tech — Computer Science & Information Technology  
+KLH University
+
+[GitHub Portfolio](https://github.com/KAMTAM-PRIYANKA23) |
+[LinkedIn](https://www.linkedin.com/in/kamtam-priyanka-2682a6364/)
